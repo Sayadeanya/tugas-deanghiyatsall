@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Profil Dean</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #4e73df, #1cc88a);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .card {
+            background: white;
+            width: 400px;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #1cc88a;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 22px;
+            color: #333;
+        }
+
+        .subtitle {
+            color: #1cc88a;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            margin: 20px 0 10px;
+            color: #4e73df;
+            font-weight: 600;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 5px;
+        }
+
+        .info {
+            text-align: left;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .info span {
+            font-weight: 600;
+            color: #4e73df;
+        }
+
+        .about {
+            font-size: 14px;
+            text-align: justify;
+            margin-top: 10px;
+        }
+
+        .hobi span {
+            display: inline-block;
+            background: #4e73df;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 12px;
+            transition: 0.3s;
+        }
+
+        .hobi span:hover {
+            background: #1cc88a;
+        }
+
+        .email {
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .email a {
+            color: #1cc88a;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <img src="potodean.jpeg" alt="Foto Profil" class="profile-img">
+
+        <h1>Dean Ghiyaatsal Aghitsnaa</h1>
+        <p class="subtitle">Mahasiswa Sistem Informasi</p>
+
+        <h3 class="section-title">Biodata</h3>
+        <div class="info"><span>NIM:</span> 252505023</div>
+        <div class="info"><span>Jurusan:</span> Sistem Informasi</div>
+        <div class="info"><span>Alamat:</span> Jl. Awi Bitung Gg. Jembar 1 No.9, Bandung</div>
+
+        <div class="email">
+            <span>Email:</span> 
+            <a href="mailto:deanga4@gmail.com">deanga4@gmail.com</a>
+        </div>
+
+        <h3 class="section-title">Tentang Saya</h3>
+        <p class="about">
+            Saya adalah mahasiswa yang memiliki minat besar di bidang Teknologi Informasi,
+            khususnya pemrograman dan pengembangan website. Saat ini saya sedang
+            mempelajari HTML, CSS, dan dasar-dasar pemrograman untuk menjadi Web Developer.
+        </p>
+
+        <h3 class="section-title">Hobi</h3>
+        <div class="hobi">
+            <span>🚵 Trabas</span>
+            <span>🏀 Basket</span>
+            <span>💻 Coding</span>
+        </div>
+            <a href="index.html" class="back">⬅ Kembali ke Home</a>
+
+    </div>
+
+</body>
+</html>
